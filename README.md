@@ -1,2 +1,149 @@
 # agenticmandascreener
-Agentic M &amp; A screener.
+# Agentic M&A Screener
+
+## Overview
+
+The Agentic M&A Screener is an AI-powered application designed to support the preliminary evaluation of mergers and acquisitions. It combines quantitative financial analysis with qualitative business intelligence to generate a structured assessment of a potential acquisition.
+
+Instead of relying solely on financial ratios, the application uses Google's Gemini model through Google AI Studio to analyze both numerical data and textual information, providing a more comprehensive view of a company's acquisition potential.
+
+This project demonstrates how agentic AI can assist in corporate finance by automating the first stage of M&A screening and helping users identify opportunities and risks more efficiently.
+
+---
+
+## Purpose
+
+Evaluating an acquisition target requires understanding both financial performance and the broader business context. Analysts often spend significant time reviewing financial statements, earnings transcripts, industry reports, and company announcements before reaching an initial conclusion.
+
+The purpose of this project is to streamline that process by allowing users to input basic financial information along with qualitative business data. The AI agent then analyzes these inputs together and generates an overall assessment, making the screening process faster, more consistent, and easier to interpret.
+
+---
+
+## Inputs
+
+The application accepts two types of inputs.
+
+### 1. Quantitative Financial Data
+
+Users enter the company's:
+
+- Total Current Assets
+- Total Current Liabilities
+
+Using these values, the application calculates the company's Current Ratio, which provides a basic measure of short-term liquidity.
+
+Example:
+
+```
+Total Current Assets: 500000
+
+Total Current Liabilities: 250000
+```
+
+---
+
+### 2. Qualitative Business Information
+
+Users can provide any relevant textual information related to the company, including:
+
+- Earnings call transcripts
+- Industry news
+- Press releases
+- Strategic announcements
+- Acquisition news
+- Company updates
+
+The AI analyzes this information to identify strategic opportunities, operational challenges, financial concerns, and industry trends that may influence the success of a potential acquisition.
+
+---
+
+## Output
+
+After processing the inputs, the application generates a structured report containing:
+
+- Calculated Current Ratio
+- Deal Viability Score (out of 100)
+- Executive Summary
+- Strategic Opportunities
+- Financial Risks
+- Operational and Integration Challenges
+- Overall Recommendation
+
+Example:
+
+```
+Calculated Current Ratio:
+2.00
+
+Deal Viability Score:
+78/100
+
+Summary:
+
+The transaction presents strong strategic alignment with Reliance's green energy strategy. While the target maintains acceptable liquidity, potential risks include high capital expenditure requirements, operational cash flow volatility, and integration challenges within Reliance's existing renewable energy ecosystem.
+```
+
+---
+
+## How It Works
+
+1. The user enters the company's current assets and current liabilities.
+2. The user provides relevant qualitative information about the company.
+3. The application sends both inputs to Google's Gemini model through Google AI Studio.
+4. The AI evaluates the financial position alongside the qualitative business context.
+5. A comprehensive M&A screening report is generated.
+
+---
+
+## Applications
+
+This project can be useful for:
+
+- Preliminary M&A screening
+- Investment banking analysis
+- Corporate finance education
+- Equity research
+- Due diligence support
+- Strategy consulting
+- Academic projects involving finance and AI
+- Demonstrating practical applications of large language models in financial decision-making
+
+---
+
+## What Makes This Project Different
+
+Many financial analysis tools focus only on numerical calculations such as liquidity ratios, leverage ratios, or profitability metrics. While these measures are important, they do not capture the broader strategic context surrounding an acquisition.
+
+This project combines structured financial data with unstructured business information, allowing the AI to evaluate both quantitative performance and qualitative factors simultaneously. Rather than simply calculating ratios, the system reasons about industry developments, strategic alignment, operational risks, and integration challenges before producing a recommendation.
+
+This combination of financial analysis and contextual reasoning makes the screening process more comprehensive than a traditional ratio-based evaluation.
+
+
+---
+
+## Future Enhancements
+
+Potential improvements include:
+
+- Additional financial ratio analysis
+- Discounted Cash Flow (DCF) valuation
+- SWOT analysis generation
+- Synergy estimation
+- ESG assessment
+- Comparable company analysis
+- Historical financial trend analysis
+- Multi-agent architecture
+- Exportable PDF reports
+- Interactive dashboard
+
+---
+
+## Disclaimer
+
+This project is intended for educational, research, and demonstration purposes. The results generated by the AI should be treated as a preliminary assessment and should not be considered financial, investment, or legal advice. Any acquisition decision should involve detailed due diligence and professional analysis.
+
+---
+
+## Author
+
+Developed as a demonstration of how agentic AI can be applied to financial analysis and M&A screening by integrating structured financial metrics with qualitative business intelligence.
